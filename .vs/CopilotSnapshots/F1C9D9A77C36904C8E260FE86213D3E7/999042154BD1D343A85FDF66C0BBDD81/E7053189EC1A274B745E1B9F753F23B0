@@ -1,0 +1,57 @@
+﻿using Microsoft.AspNetCore.Http;
+using System;
+using System.IO;
+using System.Linq;
+
+namespace PustokApp.Extentions
+{
+    public static class FileManager
+    {
+        public static string SaveFile(this IFormFile file, string folder)
+        {
+            if (file == null) throw new ArgumentNullException(nameof(file));
+
+            // Normalize folder: remove leading wwwroot/ or leading slash, normalize separators
+            folder = (folder ?? string.Empty).Replace("\\", "/").Trim();
+            if (folder.StartsWith("wwwroot/", StringComparison.OrdinalIgnoreCase))
+                folder = folder.Substring("wwwroot/".Length);
+            if (folder.StartsWith("/"))
+                folder = folder.Substring(1);
+
+            // Prevent accidental double-segments like "assets/image/assets/image/..."
+            // by collapsing duplicate occurrences of common segment
+            folder = folder.Replace("assets/image/assets/image/", "assets/image/");
+
+            string directory = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", folder ?? string.Empty);
+            if (!Directory.Exists(directory))
+                Directory.CreateDirectory(directory);
+
+            string ext = Path.GetExtension(file.FileName);
+            string fileName = Guid.NewGuid().ToString() + ext; // unique file name
+            string path = Path.Combine(directory, fileName);
+            using (var stream = new FileStream(path, FileMode.Create))
+            {
+                file.CopyTo(stream);
+            }
+
+            // Return the relative path (forward slashes) to store in DB: e.g. "assets/image/products/xyz.jpg"
+            var relative = Path.Combine(folder ?? string.Empty, fileName).Replace("\\", "/");
+            return relative;
+        }
+
+
+
+        public static bool IsImage(this IFormFile file)
+        {
+            if (file == null) return false;
+
+            var contentType = file.ContentType ?? string.Empty;
+            if (contentType.StartsWith("image/", StringComparison.OrdinalIgnoreCase))
+                return true;
+
+            var ext = Path.GetExtension(file.FileName)?.ToLowerInvariant();
+            var allowed = new[] { ".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp", ".svg" };
+            return !string.IsNullOrEmpty(ext) && allowed.Contains(ext);
+        }
+    }
+}

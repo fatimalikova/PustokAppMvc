@@ -1,0 +1,18 @@
+﻿namespace PustokApp.Extentions
+{
+    public static class FileManager
+    {
+        public static string SaveFile(this IFormFile file, string folder)
+        {
+            
+            string fileName = Guid.NewGuid().ToString() + Path.GetExtension(file.FileName); //unique file name
+            string path = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot/assets/image/" + folder, fileName);
+            using (var stream = new FileStream(path, FileMode.Create))
+            {
+                file.CopyTo(stream);
+            }
+            return fileName;
+        }
+
+    }
+}

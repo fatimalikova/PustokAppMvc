@@ -1,0 +1,23 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using PustokApp.Data;
+
+namespace PustokApp.Areas.Manage.Controllers
+{
+    public class BookController : Controller
+    {
+        private readonly PustokAppDbContext _context;
+
+        public BookController(PustokAppDbContext context)
+        {
+            _context = context;
+        }   
+
+        [Area("Manage")]
+        public IActionResult Index()
+        {
+            var books = _context.Books.Include(b => b.Author).ToList();
+            return View(books);
+        }
+    }
+}

@@ -1,0 +1,106 @@
+@model PustokApp.Models.Slider
+@{
+    ViewData["Title"] = "Edit Slider";
+}
+
+<div class="container-fluid">
+    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+        <h1 class="h3 mb-0 text-gray-800">Edit Slider</h1>
+    </div>
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Slider Information</h6>
+        </div>
+        <div class="card-body">
+            <form method="post" enctype="multipart/form-data">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                <input type="hidden" asp-for="Id" />
+                <input type="hidden" asp-for="ImageUrl" />
+
+                <div class="form-group">
+                    <label asp-for="Title" class="control-label">Title</label>
+                    <input asp-for="Title" class="form-control" />
+                    <span asp-validation-for="Title" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Description" class="control-label">Description</label>
+                    <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label class="control-label">Current Image</label>
+                    @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                    {
+                        <div>
+                            <img src="~/assets/image/bg-images/@Model.ImageUrl" alt="@Model.Title" style="max-width:200px; max-height:200px;" id="currentImage" />
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-muted">No image</div>
+                    }
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="File" class="control-label">Choose Image</label>
+                    <input asp-for="File" type="file" class="form-control" accept="image/*" />
+                    <span asp-validation-for="File" class="text-danger"></span>
+                    <div id="previewContainer" class="mt-2"></div>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="ButtonText" class="control-label">Button Text</label>
+                    <input asp-for="ButtonText" class="form-control" />
+                    <span asp-validation-for="ButtonText" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="ButtonUrl" class="control-label">Button URL</label>
+                    <input asp-for="ButtonUrl" class="form-control" />
+                    <span asp-validation-for="ButtonUrl" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                    <a href="@Url.Action("Index", "Sliders", new { area = "Manage" })" class="btn btn-secondary">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{ await Html.RenderPartialAsync("_ValidationScriptsPartial"); }
+    <script>
+        (function(){
+            var fileInput = document.querySelector('input[type="file"][name="File"]');
+            var preview = document.getElementById('previewContainer');
+            var currentImage = document.getElementById('currentImage');
+
+            if (fileInput) {
+                fileInput.addEventListener('change', function (e) {
+                    preview.innerHTML = '';
+                    var f = this.files && this.files[0];
+                    if (!f) return;
+                    if (!f.type.startsWith('image/')) {
+                        preview.textContent = 'Selected file is not an image.';
+                        return;
+                    }
+                    var reader = new FileReader();
+                    reader.onload = function (ev) {
+                        var img = document.createElement('img');
+                        img.src = ev.target.result;
+                        img.style.maxWidth = '200px';
+                        img.style.maxHeight = '200px';
+                        preview.appendChild(img);
+                        if (currentImage) currentImage.style.display = 'none';
+                    };
+                    reader.readAsDataURL(f);
+                });
+            }
+        })();
+    </script>
+}

@@ -1,0 +1,116 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using PustokApp.Data;
+using PustokApp.Models;
+using System;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace PustokApp.Areas.Manage.Controllers
+{
+    [Area("Manage")]
+    public class BookController : Controller
+    {
+        private readonly PustokAppDbContext _context;
+
+        public BookController(PustokAppDbContext context)
+        {
+            _context = context;
+        }
+
+        public async Task<IActionResult> Index()
+        {
+            var books = await _context.Books.Include(b => b.Author).ToListAsync();
+            return View(books);
+        }
+
+        public async Task<IActionResult> Details(Guid? id)
+        {
+            if (id == null) return NotFound();
+            var book = await _context.Books.Include(b => b.Author).FirstOrDefaultAsync(b => b.Id == id.Value);
+            if (book == null) return NotFound();
+            return View(book);
+        }
+
+        public async Task<IActionResult> Create()
+        {
+            ViewBag.Authors = await _context.Authors.ToListAsync();
+            return View();
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create(Book book)
+        {
+            if (!ModelState.IsValid)
+            {
+                ViewBag.Authors = await _context.Authors.ToListAsync();
+                return View(book);
+            }
+
+            book.Id = Guid.NewGuid();
+            _context.Books.Add(book);
+            await _context.SaveChangesAsync();
+            return RedirectToAction(nameof(Index));
+        }
+
+        public async Task<IActionResult> Edit(Guid? id)
+        {
+            if (id == null) return NotFound();
+            var book = await _context.Books.FindAsync(id.Value);
+            if (book == null) return NotFound();
+            ViewBag.Authors = await _context.Authors.ToListAsync();
+            return View(book);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(Guid id, Book model)
+        {
+            if (id != model.Id) return BadRequest();
+            if (!ModelState.IsValid)
+            {
+                ViewBag.Authors = await _context.Authors.ToListAsync();
+                return View(model);
+            }
+
+            var book = await _context.Books.FindAsync(id);
+            if (book == null) return NotFound();
+
+            book.Name = model.Name;
+            book.Description = model.Description;
+            book.Price = model.Price;
+            book.DiscountPercentage = model.DiscountPercentage;
+            book.AuthorId = model.AuthorId;
+            book.MainImageUrl = model.MainImageUrl;
+            book.HoverImageUrl = model.HoverImageUrl;
+            book.IsNew = model.IsNew;
+            book.IsFeatured = model.IsFeatured;
+            book.InStock = model.InStock;
+            book.Code = model.Code;
+
+            _context.Books.Update(book);
+            await _context.SaveChangesAsync();
+            return RedirectToAction(nameof(Index));
+        }
+
+        public async Task<IActionResult> Delete(Guid? id)
+        {
+            if (id == null) return NotFound();
+            var book = await _context.Books.Include(b => b.Author).FirstOrDefaultAsync(b => b.Id == id.Value);
+            if (book == null) return NotFound();
+            return View(book);
+        }
+
+        [HttpPost, ActionName("Delete")]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> DeleteConfirmed(Guid id)
+        {
+            var book = await _context.Books.FindAsync(id);
+            if (book == null) return NotFound();
+            _context.Books.Remove(book);
+            await _context.SaveChangesAsync();
+            return RedirectToAction(nameof(Index));
+        }
+    }
+}

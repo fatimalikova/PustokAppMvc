@@ -1,0 +1,183 @@
+﻿@model List<PustokApp.Models.Book>
+@{
+    ViewData["Title"] = "Books";
+}
+
+<div class="container-fluid">
+    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+        <h1 class="h3 mb-0 text-gray-800">Books</h1>
+        <a href="@Url.Action("Create", "Book", new { area = "Manage" })" class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm">
+            <i class="fas fa-plus fa-sm text-white-50"></i> Create
+        </a>
+    </div>
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Books List</h6>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>Image</th>
+                            <th>Name</th>
+                            <th>Author</th>
+                            <th>Price</th>
+                            <th>Code</th>
+                            <th>In Stock</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model != null && Model.Count > 0)
+                        {
+                            foreach (var book in Model)
+                            {
+                                var src = string.Empty;
+                                if (!string.IsNullOrEmpty(book.MainImageUrl))
+                                {
+                                    // preferred: if already starts with / or ~ or http, use Url.Content directly
+                                    if (book.MainImageUrl.StartsWith("/") || book.MainImageUrl.StartsWith("~") || book.MainImageUrl.StartsWith("http", StringComparison.OrdinalIgnoreCase))
+                                    {
+                                        src = Url.Content(book.MainImageUrl);
+                                    }
+                                    else if (book.MainImageUrl.Contains("assets/", StringComparison.OrdinalIgnoreCase))
+                                    {
+                                        src = Url.Content("~/" + book.MainImageUrl);
+                                    }
+                                    else
+                                    {
+                                        // fallback: assume stored value is just filename, try common assets folders
+                                        src = Url.Content("~/assets/image/products/" + book.MainImageUrl);
+                                    }
+                                }
+
+                                <tr>
+                                    <td>
+                                        @if (!string.IsNullOrEmpty(src))
+                                        {
+                                            <img src="@src" alt="@book.Name" style="max-width:80px; max-height:80px;" onerror="this.onerror=null; this.src='@Url.Content("~/assets/image/products/" + (book.MainImageUrl ?? ""))'" />
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">No image</span>
+                                        }
+                                    </td>
+                                    <td>@book.Name</td>
+                                    <td>@book.Author?.FullName</td>
+                                    <td>@book.Price.ToString("C")</td>
+                                    <td>@book.Code</td>
+                                    <td>@(book.InStock ? "Yes" : "No")</td>
+                                    <td>
+                                        <a href="@Url.Action("Edit", "Book", new { area = "Manage", id = book.Id })" class="btn btn-sm btn-warning">Edit</a>
+                                        <a href="@Url.Action("Details", "Book", new { area = "Manage", id = book.Id })" class="btn btn-sm btn-info">Details</a>
+                                        <button type="button" class="btn btn-sm btn-danger btn-delete" data-id="@book.Id" data-name="@book.Name">Delete</button>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="7" class="text-center text-muted">No books found</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Delete Confirmation Modal -->
+<div class="modal fade" id="bookDeleteModal" tabindex="-1" aria-labelledby="bookDeleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title text-danger" id="bookDeleteModalLabel">Confirm Delete</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="bookDeleteForm" method="post" action="@Url.Action("Delete", "Book", new { area = "Manage" })">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" id="deleteBookId" name="id" />
+                    <p>Are you sure you want to delete <strong id="deleteBookName"></strong>?</p>
+                    <div class="d-flex justify-content-end">
+                        <button type="button" class="btn btn-secondary me-2" data-bs-dismiss="modal">Cancel</button>
+                        <button type="submit" class="btn btn-danger">Delete</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        (function(){
+            var modalEl = document.getElementById('bookDeleteModal');
+            var bsModal = null;
+            try { bsModal = new bootstrap.Modal(modalEl); } catch {}
+
+            function showBackdrop() {
+                if (!document.querySelector('.modal-backdrop')) {
+                    var bd = document.createElement('div');
+                    bd.className = 'modal-backdrop fade show';
+                    document.body.appendChild(bd);
+                }
+            }
+            function removeBackdrop() {
+                var bd = document.querySelector('.modal-backdrop');
+                if (bd) bd.parentNode.removeChild(bd);
+            }
+            function hideModalFallback() {
+                if (bsModal) {
+                    try { bsModal.hide(); } catch (e) { }
+                } else {
+                    if (modalEl) {
+                        modalEl.classList.remove('show');
+                        modalEl.style.display = 'none';
+                    }
+                    removeBackdrop();
+                }
+            }
+
+            document.querySelectorAll('.btn-delete').forEach(function(btn){
+                btn.addEventListener('click', function(){
+                    var id = this.getAttribute('data-id');
+                    var name = this.getAttribute('data-name');
+                    document.getElementById('deleteBookId').value = id;
+                    document.getElementById('deleteBookName').textContent = name || '';
+                    if (bsModal) {
+                        bsModal.show();
+                    } else {
+                        // fallback: show modal and backdrop
+                        modalEl.classList.add('show');
+                        modalEl.style.display = 'block';
+                        showBackdrop();
+                    }
+                });
+            });
+
+            // Handle cancel/close buttons inside modal for both bootstrap and fallback
+            modalEl.addEventListener('click', function(ev){
+                var tgt = ev.target;
+                while (tgt && tgt !== modalEl) {
+                    if (tgt.getAttribute && tgt.getAttribute('data-bs-dismiss') === 'modal') {
+                        ev.preventDefault();
+                        hideModalFallback();
+                        return;
+                    }
+                    tgt = tgt.parentNode;
+                }
+            });
+
+            // Also ensure pressing Escape hides fallback modal
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') hideModalFallback();
+            });
+
+        })();
+    </script>
+}

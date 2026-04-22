@@ -1,0 +1,58 @@
+﻿using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Http;
+using System.Collections.Generic;
+using System.Linq;
+using System;
+using System.IO;
+
+namespace PustokApp.Attributes
+{
+    public class FileTypesAttribute : ValidationAttribute
+    {
+        public string[] Types { get; set; }
+        public FileTypesAttribute(params string[] types)
+        {
+            Types = types;
+        }
+        protected override ValidationResult IsValid(object? value, ValidationContext validationContext)
+        {
+            // allow empty (optional file inputs)
+            if (value == null) return ValidationResult.Success;
+
+            var files = new List<IFormFile>();
+            if (value is List<IFormFile> fileList)
+            {
+                files = fileList;
+            }
+            else if (value is IFormFile file)
+            {
+                files.Add(file);
+            }
+            else
+            {
+                // unknown type -> don't block model binding
+                return ValidationResult.Success;
+            }
+
+            foreach (var f in files.Where(f => f != null))
+            {
+                var contentType = f.ContentType ?? string.Empty;
+                if (!string.IsNullOrEmpty(contentType))
+                {
+                    if (Types != null && Types.Length > 0 && !Types.Contains(contentType, StringComparer.OrdinalIgnoreCase))
+                        return new ValidationResult($"Only the following file types are allowed: {string.Join(", ", Types)}");
+                }
+                else
+                {
+                    // fallback to extension check
+                    var ext = Path.GetExtension(f.FileName)?.ToLowerInvariant();
+                    var allowedExt = Types.Select(t => t.Split('/').Last()).SelectMany(e => new[] { "." + e, ".jpeg" }).Distinct().ToList();
+                    if (!string.IsNullOrEmpty(ext) && !allowedExt.Contains(ext))
+                        return new ValidationResult($"Only the following file types are allowed: {string.Join(", ", Types)}");
+                }
+            }
+
+            return ValidationResult.Success;
+        }
+    }
+}

@@ -1,0 +1,48 @@
+﻿using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Http;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace PustokApp.Attributes
+{
+    public class FileLengthAttribute: ValidationAttribute
+    {
+        public int Length { get; set; }
+        public FileLengthAttribute(int length)
+        {
+            Length = length;
+        }
+
+        protected override ValidationResult IsValid(object? value, ValidationContext validationContext)
+        {
+            // allow empty (optional file inputs)
+            if (value == null) return ValidationResult.Success;
+
+            var files = new List<IFormFile>();
+
+            if (value is List<IFormFile> fileList)
+            {
+                files = fileList;
+            }
+            else if (value is IFormFile file)
+            {
+                files.Add(file);
+            }
+            else
+            {
+                // unknown type, treat as success to avoid blocking model binding; or return error
+                return ValidationResult.Success;
+            }
+
+            foreach (var f in files.Where(f => f != null))
+            {
+                if (f.Length > Length * 1024 * 1024)
+                {
+                    return new ValidationResult($"File size must be less than {Length}MB.");
+                }
+            }
+
+            return ValidationResult.Success;
+        }
+    }
+}

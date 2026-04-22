@@ -1,0 +1,78 @@
+﻿using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Http;
+using System.Collections.Generic;
+using System.Linq;
+using System;
+using System.IO;
+
+namespace PustokApp.Attributes
+{
+    public class FileTypesAttribute : ValidationAttribute
+    {
+        public string[] Types { get; set; }
+        public FileTypesAttribute(params string[] types)
+        {
+            Types = types ?? Array.Empty<string>();
+        }
+
+        protected override ValidationResult IsValid(object? value, ValidationContext validationContext)
+        {
+            // allow empty (optional file inputs)
+            if (value == null) return ValidationResult.Success;
+
+            var files = new List<IFormFile>();
+
+            if (value is IFormFile single)
+            {
+                files.Add(single);
+            }
+            else if (value is IEnumerable<IFormFile> list)
+            {
+                files.AddRange(list.Where(f => f != null));
+            }
+            else
+            {
+                // unknown type -> do not block model binding
+                return ValidationResult.Success;
+            }
+
+            if (!files.Any())
+                return ValidationResult.Success;
+
+            foreach (var f in files)
+            {
+                if (f == null) continue;
+
+                // if file has zero length, treat as empty (no selection)
+                if (f.Length == 0) continue;
+
+                var contentType = (f.ContentType ?? string.Empty).Trim();
+                if (!string.IsNullOrEmpty(contentType))
+                {
+                    if (Types != null && Types.Length > 0 && !Types.Any(t => string.Equals(t, contentType, StringComparison.OrdinalIgnoreCase)))
+                    {
+                        return new ValidationResult($"Only the following file types are allowed: {string.Join(", ", Types)}");
+                    }
+                }
+                else
+                {
+                    // fallback to extension check
+                    var ext = Path.GetExtension(f.FileName)?.ToLowerInvariant();
+                    if (!string.IsNullOrEmpty(ext) && Types != null && Types.Length > 0)
+                    {
+                        // map provided mime types to extensions where possible (common cases)
+                        var allowedExt = Types.Select(t => t.Contains("/") ? "." + t.Split('/').Last() : t)
+                                              .Select(e => e.Replace("jpeg", "jpg"))
+                                              .Distinct(StringComparer.OrdinalIgnoreCase)
+                                              .ToList();
+
+                        if (!allowedExt.Contains(ext, StringComparer.OrdinalIgnoreCase))
+                            return new ValidationResult($"Only the following file types are allowed: {string.Join(", ", Types)}");
+                    }
+                }
+            }
+
+            return ValidationResult.Success;
+        }
+    }
+}

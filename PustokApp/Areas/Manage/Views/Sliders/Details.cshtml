@@ -1,0 +1,46 @@
+@model PustokApp.Models.Slider
+@{
+    ViewData["Title"] = "Slider Details";
+}
+
+<div class="container-fluid">
+    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+        <h1 class="h3 mb-0 text-gray-800">Slider Details</h1>
+        <a href="@Url.Action("Index", "Sliders", new { area = "Manage" })" class="btn btn-secondary">Back to list</a>
+    </div>
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">@Model.Title</h6>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6">
+                    @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                    {
+                        <img src="~/assets/image/bg-images/@Model.ImageUrl" alt="@Model.Title" class="img-fluid" style="max-height:400px;" />
+                    }
+                    else
+                    {
+                        <div class="text-muted">No image available</div>
+                    }
+                </div>
+                <div class="col-md-6">
+                    <dl class="row">
+                        <dt class="col-sm-4">Title</dt>
+                        <dd class="col-sm-8">@Model.Title</dd>
+
+                        <dt class="col-sm-4">Description</dt>
+                        <dd class="col-sm-8">@Model.Description</dd>
+
+                        <dt class="col-sm-4">Button Text</dt>
+                        <dd class="col-sm-8">@Model.ButtonText</dd>
+
+                        <dt class="col-sm-4">Button URL</dt>
+                        <dd class="col-sm-8">@Model.ButtonUrl</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

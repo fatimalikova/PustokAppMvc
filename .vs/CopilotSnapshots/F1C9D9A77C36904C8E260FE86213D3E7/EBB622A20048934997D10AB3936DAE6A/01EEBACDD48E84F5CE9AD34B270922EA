@@ -1,0 +1,48 @@
+﻿@model PustokApp.Models.Book
+@{
+    ViewData["Title"] = "Book Details";
+}
+<div class="container-fluid">
+    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+        <h1 class="h3 mb-0 text-gray-800">@Model.Name</h1>
+        <a href="@Url.Action("Index", "Book", new { area = "Manage" })" class="btn btn-secondary">Back to list</a>
+    </div>
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Book Info</h6>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-4">
+                    @if (!string.IsNullOrEmpty(Model.MainImageUrl))
+                    {
+                        <img src="@Url.Content(Model.MainImageUrl.StartsWith("/") || Model.MainImageUrl.StartsWith("~") ? Model.MainImageUrl : "~/" + Model.MainImageUrl)" class="img-fluid" alt="@Model.Name" />
+                    }
+                    else
+                    {
+                        <div class="text-muted">No image</div>
+                    }
+                </div>
+                <div class="col-md-8">
+                    <dl class="row">
+                        <dt class="col-sm-4">Author</dt>
+                        <dd class="col-sm-8">@Model.Author?.FullName</dd>
+
+                        <dt class="col-sm-4">Price</dt>
+                        <dd class="col-sm-8">@Model.Price.ToString("C")</dd>
+
+                        <dt class="col-sm-4">Code</dt>
+                        <dd class="col-sm-8">@Model.Code</dd>
+
+                        <dt class="col-sm-4">In Stock</dt>
+                        <dd class="col-sm-8">@(Model.InStock ? "Yes" : "No")</dd>
+
+                        <dt class="col-sm-4">Description</dt>
+                        <dd class="col-sm-8">@Model.Description</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
