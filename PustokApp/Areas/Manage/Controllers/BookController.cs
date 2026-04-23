@@ -133,7 +133,7 @@ namespace PustokApp.Areas.Manage.Controllers
             ViewBag.Authors = await _context.Authors.ToListAsync();
             ViewBag.Tags = await _context.Tags.ToListAsync();
             // populate TagIds for checkboxes
-            book.TagIds = book.BookTags?.Select(bt => bt.TagId).ToList() ?? new System.Collections.Generic.List<Guid>();
+            book.TagIds = book.BookTags?.Select(bt => bt.TagId).ToList();
             return View(book);
         }
 
@@ -141,7 +141,6 @@ namespace PustokApp.Areas.Manage.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(Guid id, Book model)
         {
-            // ensure TagIds read from form
             if (Request.Form.ContainsKey("TagIds"))
             {
                 var tagValues = Request.Form["TagIds"].ToArray();
@@ -149,6 +148,7 @@ namespace PustokApp.Areas.Manage.Controllers
             }
 
             if (id != model.Id) return BadRequest();
+
             if (!ModelState.IsValid)
             {
                 ViewBag.Authors = await _context.Authors.ToListAsync();
@@ -161,8 +161,7 @@ namespace PustokApp.Areas.Manage.Controllers
 
             try
             {
-                // handle main image replacement
-                if (model.MainImage != null)
+                if (model.MainImage != null && model.MainImage.Length > 0)
                 {
                     if (!string.IsNullOrEmpty(book.MainImageUrl))
                     {
@@ -172,8 +171,7 @@ namespace PustokApp.Areas.Manage.Controllers
                     book.MainImageUrl = model.MainImage.SaveFile("assets/image/products");
                 }
 
-                // handle hover image replacement
-                if (model.HoverImage != null)
+                if (model.HoverImage != null && model.HoverImage.Length > 0)
                 {
                     if (!string.IsNullOrEmpty(book.HoverImageUrl))
                     {
@@ -183,18 +181,19 @@ namespace PustokApp.Areas.Manage.Controllers
                     book.HoverImageUrl = model.HoverImage.SaveFile("assets/image/products");
                 }
 
-                // add new additional images
                 if (model.Files != null && model.Files.Any())
                 {
                     foreach (var f in model.Files)
                     {
-                        var fileName = f.SaveFile("assets/image/products");
-                        var bi = new BookImage { Image = fileName, BookId = book.Id };
-                        _context.Add(bi);
+                        if (f != null && f.Length > 0)
+                        {
+                            var fileName = f.SaveFile("assets/image/products");
+                            var bi = new BookImage { Image = fileName, BookId = book.Id };
+                            _context.Add(bi);
+                        }
                     }
                 }
 
-                // update tags: remove existing and add new
                 var existingTags = book.BookTags?.ToList() ?? new System.Collections.Generic.List<BookTag>();
                 if (existingTags.Any())
                 {
@@ -208,7 +207,6 @@ namespace PustokApp.Areas.Manage.Controllers
                     }
                 }
 
-                // update fields
                 book.Name = model.Name;
                 book.Description = model.Description;
                 book.Price = model.Price;

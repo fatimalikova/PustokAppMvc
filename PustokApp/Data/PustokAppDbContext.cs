@@ -1,14 +1,12 @@
 ﻿using Azure;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using PustokApp.Models;
 
 namespace PustokApp.Data
 {
-    public class PustokAppDbContext : DbContext
+    public class PustokAppDbContext(DbContextOptions < PustokAppDbContext > options) : IdentityDbContext<AppUser>(options)
     {
-        public PustokAppDbContext(DbContextOptions<PustokAppDbContext> options) : base(options)
-        {
-        }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(PustokAppDbContext).Assembly);

@@ -1,6 +1,42 @@
 ﻿@model List<Book>
 @foreach (var book in Model)
 {
+    string mainSrc = null;
+    string hoverSrc = null;
+    if (!string.IsNullOrEmpty(book.MainImageUrl))
+    {
+        var v = book.MainImageUrl.Trim();
+        if (v.StartsWith("/") || v.StartsWith("~") || v.StartsWith("http", System.StringComparison.OrdinalIgnoreCase))
+        {
+            mainSrc = Url.Content(v);
+        }
+        else if (v.IndexOf("assets/", System.StringComparison.OrdinalIgnoreCase) >= 0)
+        {
+            mainSrc = Url.Content("~/" + v.TrimStart('~', '/'));
+        }
+        else
+        {
+            mainSrc = Url.Content("~/assets/image/products/" + v);
+        }
+    }
+
+    if (!string.IsNullOrEmpty(book.HoverImageUrl))
+    {
+        var v = book.HoverImageUrl.Trim();
+        if (v.StartsWith("/") || v.StartsWith("~") || v.StartsWith("http", System.StringComparison.OrdinalIgnoreCase))
+        {
+            hoverSrc = Url.Content(v);
+        }
+        else if (v.IndexOf("assets/", System.StringComparison.OrdinalIgnoreCase) >= 0)
+        {
+            hoverSrc = Url.Content("~/" + v.TrimStart('~', '/'));
+        }
+        else
+        {
+            hoverSrc = Url.Content("~/assets/image/products/" + v);
+        }
+    }
+
     <div class="single-slide">
         <div class="product-card">
             <div class="product-header">
@@ -15,10 +51,24 @@
             </div>
             <div class="product-card--body">
                 <div class="card-image">
-                    <img src="~/assets/image/products/@book.MainImageUrl" alt="">
+                    @if (!string.IsNullOrEmpty(mainSrc))
+                    {
+                        <img src="@mainSrc" alt="@book.Name" onerror="this.onerror=null;this.src='@Url.Content("~/assets/image/products/" + (book.MainImageUrl ?? ""))'" />
+                    }
+                    else
+                    {
+                        <img src="@Url.Content("~/assets/image/products/" + (book.MainImageUrl ?? ""))" alt="@book.Name" />
+                    }
                     <div class="hover-contents">
                         <a asp-controller="Books" asp-action="Details" asp-route-id="@book.Id" class="hover-image">
-                            <img src="~/assets/image/products/@book.HoverImageUrl" alt="">
+                            @if (!string.IsNullOrEmpty(hoverSrc))
+                            {
+                                <img src="@hoverSrc" alt="@book.Name" onerror="this.onerror=null;this.src='@Url.Content("~/assets/image/products/" + (book.HoverImageUrl ?? ""))'" />
+                            }
+                            else
+                            {
+                                <img src="@Url.Content("~/assets/image/products/" + (book.HoverImageUrl ?? ""))" alt="@book.Name" />
+                            }
                         </a>
                         <div class="hover-btns">
                             <a href="cart.html" class="single-btn">

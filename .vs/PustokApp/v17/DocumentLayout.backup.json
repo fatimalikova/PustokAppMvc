@@ -3,100 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\models\\bookimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\bookimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\attributes\\filelengthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\attributes\\filelengthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\attributes\\filetypesattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\attributes\\filetypesattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\views\\sliders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\sliders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\extentions\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\extentions\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\pustokappdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\pustokappdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260422055238_resetall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260422055238_resetall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\views\\shared\\_bookspartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\views\\shared\\_bookspartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\configurations\\bookconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\configurations\\bookconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\controllers\\sliderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\controllers\\sliderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\views\\sliders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\sliders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\views\\sliders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\views\\sliders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\areas\\manage\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\models\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\models\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\services\\layoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\services\\layoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\areas\\manage\\views\\sliders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -127,38 +51,6 @@
       "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\views\\books\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\.gitkeep||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\.gitkeep||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260418201714_mig_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260418201714_mig_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260418201714_mig_5.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260418201714_mig_5.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260416185753_mig_4.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260416185753_mig_4.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260421183344_mig_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260421183344_mig_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260421183344_mig_6.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260421183344_mig_6.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260416185753_mig_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260416185753_mig_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260415172548_mig_3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260415172548_mig_3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260415172548_mig_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260415172548_mig_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -177,16 +69,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260410193007_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260410193007_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|c:\\users\\fmeli\\onedrive\\desktop\\pustokappmvc\\pustokapp\\pustokapp\\data\\migrations\\20260501120000_initialbaseline.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE417FF1-A769-4A77-A05D-FCB83C13C36A}|PustokApp\\PustokApp.csproj|solutionrelative:pustokapp\\data\\migrations\\20260501120000_initialbaseline.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fmeli\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fmeli\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -196,7 +78,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 311,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -216,284 +98,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BookImage.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\BookImage.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Models\\BookImage.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\BookImage.cs",
-              "RelativeToolTip": "PustokApp\\Models\\BookImage.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T18:15:14.246Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FileManager.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Extentions\\FileManager.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Extentions\\FileManager.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Extentions\\FileManager.cs",
-              "RelativeToolTip": "PustokApp\\Extentions\\FileManager.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T17:12:40.1Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FileLengthAttribute.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Attributes\\FileLengthAttribute.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Attributes\\FileLengthAttribute.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Attributes\\FileLengthAttribute.cs",
-              "RelativeToolTip": "PustokApp\\Attributes\\FileLengthAttribute.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T08:50:49.963Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FileTypesAttribute.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Attributes\\FileTypesAttribute.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Attributes\\FileTypesAttribute.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Attributes\\FileTypesAttribute.cs",
-              "RelativeToolTip": "PustokApp\\Attributes\\FileTypesAttribute.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAowBUAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T17:06:51.639Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BookController.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\BookController.cs*",
-              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Controllers\\BookController.cs*",
-              "ViewState": "AgIAANEAAAAAAAAAAAAhwJQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T14:46:03.141Z",
+              "DocumentIndex": 1,
+              "Title": "_BooksPartialView.cshtml",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Views\\Shared\\_BooksPartialView.cshtml",
+              "RelativeDocumentMoniker": "PustokApp\\Views\\Shared\\_BooksPartialView.cshtml",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Views\\Shared\\_BooksPartialView.cshtml",
+              "RelativeToolTip": "PustokApp\\Views\\Shared\\_BooksPartialView.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T18:35:57.216Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Book.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Book.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Models\\Book.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Book.cs",
-              "RelativeToolTip": "PustokApp\\Models\\Book.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAeAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
+              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Controllers\\BookController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T14:57:37.21Z"
+              "WhenOpened": "2026-04-23T18:34:51.851Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Sliders\\Edit.cshtml",
-              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Sliders\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Sliders\\Edit.cshtml",
-              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Sliders\\Edit.cshtml",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAqwEsAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T05:46:25.928Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "PustokAppDbContextModelSnapshot.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\PustokAppDbContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\PustokAppDbContextModelSnapshot.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\PustokAppDbContextModelSnapshot.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\PustokAppDbContextModelSnapshot.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T16:56:14.133Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "20260422055238_ResetAll.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260422055238_ResetAll.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260422055238_ResetAll.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260422055238_ResetAll.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260422055238_ResetAll.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T16:56:46.321Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Author.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Author.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Models\\Author.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Author.cs",
-              "RelativeToolTip": "PustokApp\\Models\\Author.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T16:50:47.952Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "20260430120000_Init.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.Designer.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.Designer.cs",
-              "ToolTip": "C:\\Users\\fmeli\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.Designer.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T16:56:33.142Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "20260430120000_Init.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.cs",
-              "ToolTip": "C:\\Users\\fmeli\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\668110317\\20260430120000_Init.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T16:56:33.02Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "20260501120000_InitialBaseline.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260501120000_InitialBaseline.Designer.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260501120000_InitialBaseline.Designer.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260501120000_InitialBaseline.Designer.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260501120000_InitialBaseline.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T16:56:02.183Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "BookConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Configurations\\BookConfiguration.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Configurations\\BookConfiguration.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Configurations\\BookConfiguration.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Configurations\\BookConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T16:12:59.924Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 2,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Create.cshtml",
               "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Book\\Create.cshtml",
               "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Create.cshtml",
               "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Book\\Create.cshtml",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAEwEoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T15:09:21.116Z"
+              "WhenOpened": "2026-04-22T15:09:21.116Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Edit.cshtml",
-              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Book\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Edit.cshtml",
-              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Book\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T15:45:10.258Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Details.cshtml",
-              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Book\\Details.cshtml",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Details.cshtml",
-              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Book\\Details.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAWwEUAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T15:10:15.515Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Index.cshtml",
-              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Book\\Index.cshtml",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Book\\Index.cshtml",
-              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Book\\Index.cshtml",
-              "ViewState": "AgIAAJ8AAAAAAAAAAAAYwC0AAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T14:47:24.85Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "SlidersController.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\SlidersController.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Controllers\\SlidersController.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Controllers\\SlidersController.cs",
-              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Controllers\\SlidersController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMUAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "PustokApp\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Book.cs*",
+              "RelativeToolTip": "PustokApp\\Models\\Book.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:46:05.587Z"
+              "WhenOpened": "2026-04-23T17:15:11.538Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Slider.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Slider.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Models\\Slider.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Slider.cs",
-              "RelativeToolTip": "PustokApp\\Models\\Slider.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:42:33.546Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Sliders\\Details.cshtml",
-              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Sliders\\Details.cshtml",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Sliders\\Details.cshtml",
-              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Sliders\\Details.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T08:22:44.027Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Sliders\\Index.cshtml",
-              "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Sliders\\Index.cshtml",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Sliders\\Index.cshtml",
-              "RelativeToolTip": "PustokApp\\Areas\\Manage\\Views\\Sliders\\Index.cshtml",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAAACUAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T05:46:30.109Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "LayoutService.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Services\\LayoutService.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Services\\LayoutService.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Services\\LayoutService.cs",
-              "RelativeToolTip": "PustokApp\\Services\\LayoutService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:58:58.382Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 4,
               "Title": "Setting.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Setting.cs",
               "RelativeDocumentMoniker": "PustokApp\\Models\\Setting.cs",
@@ -505,139 +162,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "PustokApp\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "PustokApp\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T05:56:15.158Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "PustokApp\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "PustokApp\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAACEAAABfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-22T05:56:11.97Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "PustokApp\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\appsettings.Development.json",
-              "RelativeToolTip": "PustokApp\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-04-22T05:48:47.361Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": ".gitkeep",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\.gitkeep",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\.gitkeep",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\.gitkeep",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\.gitkeep",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-04-22T05:50:56.211Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "20260418201714_mig_5.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260418201714_mig_5.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260418201714_mig_5.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260418201714_mig_5.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260418201714_mig_5.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:47:05.472Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "20260418201714_mig_5.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260418201714_mig_5.Designer.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260418201714_mig_5.Designer.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260418201714_mig_5.Designer.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260418201714_mig_5.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:47:05.751Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "20260416185753_mig_4.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260416185753_mig_4.Designer.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260416185753_mig_4.Designer.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260416185753_mig_4.Designer.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260416185753_mig_4.Designer.cs",
-              "ViewState": "AgIAAP0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:47:05.049Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "20260421183344_mig_6.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260421183344_mig_6.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260421183344_mig_6.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260421183344_mig_6.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260421183344_mig_6.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:47:06.041Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "20260421183344_mig_6.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260421183344_mig_6.Designer.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260421183344_mig_6.Designer.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260421183344_mig_6.Designer.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260421183344_mig_6.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:47:06.567Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "20260416185753_mig_4.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260416185753_mig_4.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260416185753_mig_4.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260416185753_mig_4.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260416185753_mig_4.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:47:04.754Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "20260415172548_mig_3.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260415172548_mig_3.Designer.cs",
-              "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260415172548_mig_3.Designer.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260415172548_mig_3.Designer.cs",
-              "RelativeToolTip": "PustokApp\\Data\\Migrations\\20260415172548_mig_3.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-22T05:47:04.468Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 12,
               "Title": "20260415172548_mig_3.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260415172548_mig_3.cs",
               "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260415172548_mig_3.cs",
@@ -649,7 +174,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 13,
               "Title": "20260411195736_mig_2.Designer.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260411195736_mig_2.Designer.cs",
               "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260411195736_mig_2.Designer.cs",
@@ -661,7 +186,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 14,
               "Title": "20260411195736_mig_2.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260411195736_mig_2.cs",
               "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260411195736_mig_2.cs",
@@ -673,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 15,
               "Title": "20260410193007_mig_1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260410193007_mig_1.Designer.cs",
               "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260410193007_mig_1.Designer.cs",
@@ -685,7 +210,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 16,
               "Title": "20260410193007_mig_1.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Data\\Migrations\\20260410193007_mig_1.cs",
               "RelativeDocumentMoniker": "PustokApp\\Data\\Migrations\\20260410193007_mig_1.cs",
@@ -697,7 +222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 5,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Areas\\Manage\\Views\\Sliders\\Create.cshtml",
               "RelativeDocumentMoniker": "PustokApp\\Areas\\Manage\\Views\\Sliders\\Create.cshtml",
@@ -709,7 +234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 6,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "PustokApp\\Controllers\\HomeController.cs",
@@ -721,7 +246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 7,
               "Title": "Tag.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Models\\Tag.cs",
               "RelativeDocumentMoniker": "PustokApp\\Models\\Tag.cs",
@@ -733,7 +258,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 8,
               "Title": "HomeVm.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\ViewModels\\HomeVm.cs",
               "RelativeDocumentMoniker": "PustokApp\\ViewModels\\HomeVm.cs",
@@ -745,7 +270,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 9,
               "Title": "BookVm.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\ViewModels\\BookVm.cs",
               "RelativeDocumentMoniker": "PustokApp\\ViewModels\\BookVm.cs",
@@ -757,7 +282,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 10,
               "Title": "BookDetailVm.cs",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\ViewModels\\BookDetailVm.cs",
               "RelativeDocumentMoniker": "PustokApp\\ViewModels\\BookDetailVm.cs",
@@ -769,15 +294,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 11,
               "Title": "Detail.cshtml",
               "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Views\\Books\\Detail.cshtml",
               "RelativeDocumentMoniker": "PustokApp\\Views\\Books\\Detail.cshtml",
               "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\PustokAppMvc\\PustokApp\\PustokApp\\Views\\Books\\Detail.cshtml",
               "RelativeToolTip": "PustokApp\\Views\\Books\\Detail.cshtml",
-              "ViewState": "AgIAAGEBAAAAAAAAAAAAAI8BAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAF4BAAAAAAAAAIBJwI8BAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-04-16T19:56:27.531Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 136,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             }
           ]
         }
